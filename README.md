@@ -1,5 +1,9 @@
 # Echo
 
+![Echo: hold to record, release to play back, with an optional delay](demo.gif)
+
+*A drawing that shows how it works, not a screen recording.*
+
 An iPhone app for hearing your own voice back: hold the button to record, release to play.
 
 ## Features
